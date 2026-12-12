@@ -31,6 +31,9 @@ h2{font-size:34px;color:#ffe9b0;margin:0 0 8px}
 .offer{background:#241a10;border:1px solid #b7792b;border-radius:14px;padding:20px}
 .offer .price{font-size:26px;color:#ffcf6e;font-weight:700}
 .offer h3{margin:0 0 6px;font-size:22px}
+.offer.limited-edition{position:relative;border:3px solid #ffd700;box-shadow:0 0 24px rgba(255,215,0,.45);background:#2a2110}
+.offer.limited-edition .stamp{display:inline-block;padding:6px 12px;border:2px solid #ffd700;border-radius:6px;color:#ffd700;letter-spacing:.15em;text-transform:uppercase;font:700 13px system-ui,sans-serif;transform:rotate(-3deg);margin-bottom:12px}
+.offer.limited-edition img{width:100%;height:auto;display:block;border-radius:10px;margin:0 0 14px}
 footer{color:#c9a876;font-size:14px;text-align:center}
 @media(max-width:700px){.hero,.steps,.offers{grid-template-columns:1fr}h1{font-size:46px}}
 </style>
@@ -42,8 +45,8 @@ footer{color:#c9a876;font-size:14px;text-align:center}
 <div>
 <h1>Bag of Rocks</h1>
 <p class="tagline">A modern solution to a timeless problem</p>
-<p>Some problems need a plan. Some need a meeting. Some need a bag. A bag with rocks in and or around it. This is that bag.</p>
-<p><a class="cta" href="#offers">Get your bag</a><a class="cta alt" href="#protocol">Learn the protocol</a></p>
+<p>Some problems need a plan. Some need a meeting. Some need a bag. A bag with rocks in and or around it. The Bag of Rocks is here. It's a bag. It's full of rocks. It's the whole plan.</p>
+<p><a class="cta" href="#offers">Get your bag</a> <a class="cta alt" href="#protocol">Learn the protocol</a></p>
 <p><small>As seen in the tavern. Results may vary. Rocks are rocks.</small></p>
 </div>
 <div class="mascot" aria-label="Chibi rogue mascot holding a bag of rocks">
@@ -58,43 +61,38 @@ footer{color:#c9a876;font-size:14px;text-align:center}
 <h2>The Four-Step Protocol</h2>
 <p>Ancient wisdom, modern packaging. Follow the steps in order. Do not improvise until step four.</p>
 <div class="steps">
-<div class="step"><b>1.</b><h3>Gently toss a rock at the problem</h3><p>Not hard. Not angry. Just a gentle toss, with intent. Let the rock introduce itself.</p></div>
-<div class="step"><b>2.</b><h3>Break attention</h3><p>The moment the rock lands, every eye moves. The problem loses the room. You keep it.</p></div>
-<div class="step"><b>3.</b><h3>Deploy the decoy</h3><p>Point confidently and say: &ldquo;damn bro he went that way...&rdquo; The problem will look. Everyone looks.</p></div>
-<div class="step"><b>4.</b><h3>Heckle until natural social bullying occurs</h3><p>Keep it light, keep it quick, and let the room do the rest. Nature takes its course.</p></div>
+<div class="step"><b>1.</b><h3>Gently toss a rock at the problem</h3><p>Not hard. Not angry. Just a gentle toss.</p></div>
+<div class="step"><b>2.</b><h3>Break attention</h3><p>The moment the rock lands, every eye moves. The plan is now in motion.</p></div>
+<div class="step"><b>3.</b><h3>Walk away while it still makes sense</h3><p>Leave the rock. Leave the problem. Leave before anyone asks questions.</p></div>
+<div class="step"><b>4.</b><h3>Improvise</h3><p>Now, and only now, improvise. You have earned it. The bag believes in you.</p></div>
 </div>
 </section>
-<section>
-<h2>Wait&hellip; does this actually work?</h2>
-<div class="chat" aria-label="Chat-shaped advertisement">
-<p style="text-align:center;color:#c9a876;margin:0"><small>THE TAVERN GROUP CHAT</small></p>
-<div class="bubble left">Have you ever been in a situation where bag of rocks = valid solution?</div>
-<div class="bubble right">Then you need a bag.</div>
-<div class="bubble left">A bag with rocks in and or around it.</div>
-<div class="bubble right">A bag of rocks.</div>
+<section id="reviews">
+<h2>Reviews</h2>
+<div class="chat">
+<div class="bubble left"><b>Jeff</b><br>&ldquo;Bro, that bag was full of rocks?&rdquo;</div>
+<div class="bubble right"><b>Chad</b><br>&ldquo;Yeah bro. I opened it and there were just rocks in there bro.&rdquo;</div>
+<div class="bubble left"><b>Jeff</b><br>&ldquo;Wait but then why did it cost so much?&rdquo;</div>
+<div class="bubble right"><b>Chad</b><br>&ldquo;Because the rocks are a limited edition.&rdquo;</div>
 </div>
-<p style="text-align:center">That is the whole pitch. That is also, somehow, enough.</p>
 </section>
 <section id="offers">
-<h2>Choose your rocks</h2>
-<p>Every bag is ready for gentle tossing, dramatic pointing, and tavern-approved heckling.</p>
+<h2>Choose your offer</h2>
 <div class="offers">
-<div class="offer"><h3>The Classic Bag</h3><p class="price">7 easy payments of $1.22</p><p>One bag. Several rocks. Zero meetings about the problem. The original modern solution.</p></div>
-<div class="offer"><h3>Five-Bag Bundle</h3><p class="price">5 bags for $20</p><p>One for you, one for the rogue, and three for problems you have not met yet. Stock up.</p></div>
-<div class="offer"><h3>Signature Rocks</h3><p class="price">Subscription</p><p>Join the Signature Rocks subscription and receive a fresh signed rock on a regular basis. Collect them. Display them. toss them gently.</p></div>
-<div class="offer"><h3>Dark Matter Collector Bag</h3><p class="price">Collector&rsquo;s edition</p><p>The rarest bag of all. You throw it at yourself to get attention. It works. It always works.</p></div>
-  <div class="offer"><h3>Homebrew DIY Pack</h3><p class="price">Price on the counter</p><p>A bag and some rocks, so you can make your own Bag of Rocks. Assemble it yourself, pick your own stones - the rogue approves of self-reliance.</p></div>
-  <div class="offer"><h3>Starter Pack</h3><p class="price">Price on the counter</p><p>The first-timer's bag: a bag of rocks plus a quick-start guide to the four-step protocol, for first-time hecklers.</p></div>
-  <div class="offer"><h3>Booster Packs</h3><p class="price">Price on the counter</p><p>Extra rocks to top up your bag. Signature stones, river-polished singles, and mystery rocks. Collect them all, trade them with other hecklers, and never run dry mid-situation.</p></div>
-  <div class="offer"><h3>Virtual Rocks</h3><p class="price">Price on the counter</p><p>Rocks for the digital age. No weight, no shipping, all heckle. A virtual bag for virtual situations.</p></div>
-  <div class="offer"><h3>Rock Storage</h3><p class="price">Price on the counter</p><p>Somewhere to keep your rocks between situations. A vault, a shelf, a pocket dimension for pebbles. Your rocks, stored, ready.</p></div>
-  <div class="offer"><h3>Artificial Rocks (ARs)</h3><p class="price">Price on the counter</p><p>A bag of rocks that comes with slingshots. Augmented reality, the rogue way: real rocks, real slingshot, extended range on every toss.</p></div>
+<div class="offer limited-edition"><span class="stamp">LIMITED EDITION</span><img src="1000006305_0_o3uv.jpg" alt="The !ateM Bag of Rocks: a handbag carved from solid stone, with a metal clasp handle"><h3>The !ateM Bag of Rocks</h3><p class="price">Price on the counter</p><p>A bag that IS a rock: a handbag carved from solid stone, with a metal clasp handle.</p><p>only available to billionaires, Dua Lipa, Elton John, Childish Gambino and golden ticket holders.</p><p>Golden tickets are hidden in booster packs sold everywhere.</p></div>
+<div class="offer"><h3>Classic Bag</h3><p class="price">$500</p><p>Our standard bag, full of rocks. This is where it started. This is where it remains.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
+<div class="offer"><h3>Premium Bag</h3><p class="price">$500</p><p>It's the same as the classic bag, except it costs the same.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
+<div class="offer"><h3>The 6 Pack</h3><p class="price">$500</p><p>Six individual bags, each filled with rocks. They are in a slightly bigger bag.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
+<div class="offer"><h3>Extra Large Bag</h3><p class="price">$500</p><p>The bigger one. It looks bigger because it is.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
+<div class="offer"><h3>Travel Bag</h3><p class="price">$500</p><p>Our travel bag. Rocks in a bag you can carry on a plane. The plane is not included.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
+<div class="offer"><h3>Gift Bag</h3><p class="price">$500</p><p>A bag full of rocks you can give to somebody as a gift. The somebody has to take the rocks.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
+<div class="offer"><h3>The Starter Bag</h3><p class="price">$500</p><p>A starter bag full of rocks. Perfect for first timers. Also perfect for last timers.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
+<div class="offer"><h3>The Commemorative Bag</h3><p class="price">$500</p><p>The Commemorative Bag. A bag full of rocks. To commemorate the bag full of rocks.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
+<div class="offer"><h3>Bag of Rocks (Bag of Rocks)</h3><p class="price">$500</p><p>A bag of rocks, inside a bag of rocks. Inside a bag of rocks. It's bags all the way down.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
+<div class="offer"><h3>Your Bag</h3><p class="price">$500</p><p>Your bag. You buy it, it's your bag. It's full of rocks, but they are your rocks.</p><p><a href="https://venmo.com/u/techtimeit">Pay with Venmo</a></p></div>
 </div>
 </section>
 </main>
-<footer>
-<p>Bag of Rocks &bull; shop.techtimeit.com &bull; A modern solution to a timeless problem.</p>
-<p>Please toss responsibly. No problems were harmed in the making of this page.</p>
-</footer>
+<footer>Bag of Rocks &mdash; Techtimeit &mdash; It's a bag. It's full of rocks.</footer>
 </body>
 </html>
